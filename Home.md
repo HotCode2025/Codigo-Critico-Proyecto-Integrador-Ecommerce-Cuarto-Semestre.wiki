@@ -4,7 +4,7 @@ E-commerce de vinos de bodegas boutique del Valle de Uco, Mendoza. Proyecto inte
 
 ## Enlaces
 
-- **Sitio en producción:** https://altos-del-uco-equipo.vercel.app (también entra por https://www.altosdeluco.com.ar, que redirige al sitio)
+- **Sitio en producción:** https://www.altosdeluco.com.ar (si se entra por `altosdeluco.com.ar`, redirige a esta dirección)
 - **Tablero del proyecto:** https://github.com/orgs/HotCode2025/projects/149
 - **Releases:** [https://github.com/HotCode2025/Codigo-Critico-Proyecto-Integrador-Ecommerce-Cuarto-Semestre/releases](https://github.com/HotCode2025/Codigo-Critico-Proyecto-Integrador-Ecommerce-Cuarto-Semestre/releases)
 - **Milestones (sprints):** [https://github.com/HotCode2025/Codigo-Critico-Proyecto-Integrador-Ecommerce-Cuarto-Semestre/milestones?state=closed](https://github.com/HotCode2025/Codigo-Critico-Proyecto-Integrador-Ecommerce-Cuarto-Semestre/milestones?state=closed)
